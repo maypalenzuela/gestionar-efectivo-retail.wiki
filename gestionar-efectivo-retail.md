@@ -1,0 +1,1 @@
+[gestionar efectivo retail](https://www.prosegur.es/prosegursmartcash/sectores/retail)
